@@ -39,7 +39,7 @@ public final class AdvStore {
     public static final String NS = "s5";
     public static final ResourceLocation ROOT = new ResourceLocation(NS, "root");
     private static final String ROOT_BACKGROUND = "minecraft:textures/block/gray_concrete.png";
-    private static final String[] DEFAULTS = {"root", "attempt", "spinning"};
+    private static final String[] DEFAULTS = {"root", "attempt", "spinning", "radium_coffee"};
 
     /** Флажки из блока {@code "s5"}: всплывашка (только себе), сообщение в общий чат, скрытое. */
     public record Flags(boolean toast, boolean chat, boolean hidden) {}

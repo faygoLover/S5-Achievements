@@ -1,0 +1,8 @@
+{
+  "display": {
+    "icon": { "item": "s5items:radium_coffee" },
+    "title": "Вы уволены.",
+    "description": "Кто трогал мой кофе?"
+  },
+  "s5": { "toast": true, "chat": false, "hidden": true }
+}
