@@ -16,14 +16,14 @@ import java.util.Locale;
 import java.util.Set;
 
 /**
- * Шутка: {@code /sex anasvaldigor | archibald | Арчибальд}, без прав. Первый раз — скрытое достижение {@code s5:attempt},
+ * Шутка: {@code /sex anasvaldigor | archibald | Арчибальд | makishima414}, без прав. Первый раз — скрытое достижение {@code s5:attempt},
  * дальше по строке в чат только этому игроку, потом команда молчит. Счётчик — в данных игрока (переживает смерть).
  * Кириллицу {@code word()} не пропускает, поэтому {@code greedyString} и сравнение.
  */
 public final class SexCommand {
     private SexCommand() {}
 
-    private static final Set<String> TARGETS = Set.of("anasvaldigor", "archibald", "арчибальд");
+    private static final Set<String> TARGETS = Set.of("anasvaldigor", "archibald", "арчибальд", "makishima414");
     private static final String COUNTER = "s5adv_sex";
     private static final String[] REPLIES = {"Нет", "Просто нет", "Хватит", "Я этого не одобряю", "Со дна постучали", "Арчибальд запомнит это"};
     private static final SimpleCommandExceptionType UNKNOWN = new SimpleCommandExceptionType(Component.translatable("command.unknown.argument"));

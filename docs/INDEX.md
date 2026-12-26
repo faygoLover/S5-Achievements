@@ -22,7 +22,7 @@
 - `S5Adv`, 46 — S5 Achievements — достижения сервера «Департамент S5» в одной вкладке.
 - `S5AdvCommand`, 94 — /s5adv reload | list [игрок] | give | revoke — права 2.
 - `S5Advancements`, 50 — Публичное API для других модов.
-- `SexCommand`, 57 — Шутка: /sex anasvaldigor | archibald | Арчибальд, без прав.
+- `SexCommand`, 57 — Шутка: /sex anasvaldigor | archibald | Арчибальд | makishima414, без прав.
 
 ### `faygolover.s5adv.mixin`
 - `ServerAdvancementManagerMixin`, 33 — После загрузки достижений датапаков (старт сервера, /reload) в готовый список добавляются наши из config/s5adv.
