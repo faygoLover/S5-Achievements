@@ -1,4 +1,5 @@
 build/
+preview/
 .gradle/
 run/
 out/

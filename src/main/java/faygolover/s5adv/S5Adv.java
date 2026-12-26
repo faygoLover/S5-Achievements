@@ -24,11 +24,14 @@ public class S5Adv {
         var bus = MinecraftForge.EVENT_BUS;
         bus.addListener(S5Adv::onCommands);
         bus.addListener(S5Adv::onEarn);
+        bus.addListener(AmogusCommand::onTick);
+        bus.addListener(AmogusCommand::onStopped);
     }
 
     private static void onCommands(RegisterCommandsEvent e) {
         S5AdvCommand.register(e.getDispatcher());
         SexCommand.register(e.getDispatcher());
+        AmogusCommand.register(e.getDispatcher());
     }
 
     /** Флажок «в общий чат»: ванильное сообщение о достижении всем игрокам (gamerule announceAdvancements не нужен). */

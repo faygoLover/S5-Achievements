@@ -24,11 +24,14 @@
 **Выдать.** из игры — `/s5adv give|revoke`; из кода — любой мод через `RpCoreAPI.grantAdvancement` или этот мод
 через `S5Advancements.grant / revoke / has` (обычная ванильная выдача всех критериев).
 
+**Пасхалка.** `/amogus` → `AmogusCommand`: картинка одним сообщением, `s5:amogus`, ноты `SONG` по тикам сервера
+(`onTick`) пакетами ванильных звуков только этому игроку. Повтор — через 5 секунд (в памяти сервера).
+
 ## 3. Карта пакетов
 
 | Пакет | За что отвечает | С чего начать читать |
 |---|---|---|
-| `s5adv` | весь мод | `S5Adv` (вход), `AdvStore` (файлы → достижения), `S5Advancements` (API), `S5AdvCommand`, `ManagerAccess`, `SexCommand` (шуточная команда) |
+| `s5adv` | весь мод | `S5Adv` (вход), `AdvStore` (файлы → достижения), `S5Advancements` (API), `S5AdvCommand`, `ManagerAccess`, `SexCommand` и `AmogusCommand` (шуточные команды) |
 | `mixin` | вставка своих достижений в менеджер ванили | `ServerAdvancementManagerMixin` |
 
 ## 4. Хочу добавить… — рецепты

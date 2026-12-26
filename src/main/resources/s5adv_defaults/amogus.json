@@ -1,0 +1,8 @@
+{
+  "display": {
+    "icon": { "item": "minecraft:red_shulker_box" },
+    "title": "Подозрительный сотрудник",
+    "description": "Один из нас не из Департамента. И это ты."
+  },
+  "s5": { "toast": true, "chat": false, "hidden": true }
+}
