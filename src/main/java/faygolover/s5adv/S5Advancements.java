@@ -12,14 +12,14 @@ import net.minecraft.server.level.ServerPlayer;
 public final class S5Advancements {
     private S5Advancements() {}
 
-    /** Выдать достижение целиком (все условия). true — выдано сейчас; false — уже было или нет такого. */
+    /** Выдать достижение целиком (все условия). true — выполнено сейчас; false — уже было, нет такого или не засчиталось. */
     public static boolean grant(ServerPlayer player, String id) {
         Advancement adv = get(player, id);
         if (adv == null) return false;
         AdvancementProgress progress = player.getAdvancements().getOrStartProgress(adv);
         if (progress.isDone()) return false;
         for (String criterion : progress.getRemainingCriteria()) player.getAdvancements().award(adv, criterion);
-        return true;
+        return progress.isDone();
     }
 
     /** Отозвать достижение. true — было и отозвано. */

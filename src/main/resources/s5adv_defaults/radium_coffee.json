@@ -4,5 +4,5 @@
     "title": "Вы уволены.",
     "description": "Кто трогал мой кофе?"
   },
-  "s5": { "toast": true, "chat": false, "hidden": true }
+  "s5": { "toast": true, "chat": false, "hidden": true, "icon_fallback": "minecraft:potion" }
 }

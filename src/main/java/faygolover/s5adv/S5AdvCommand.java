@@ -43,7 +43,8 @@ public final class S5AdvCommand {
     private static int reload(CommandContext<CommandSourceStack> c) {
         AdvStore.Result r = AdvStore.reload(c.getSource().getServer());
         c.getSource().sendSuccess(() -> Component.literal("[s5adv] Перечитано: " + r.loaded() + " достижений"
-                + (r.errors().isEmpty() ? ", ошибок нет" : ", ошибок: " + r.errors().size())), true);
+                + (r.errors().isEmpty() ? ", ошибок нет" : ", ошибок: " + r.errors().size())
+                + (r.applied() ? "" : " — изменения не применены")), true);
         for (String err : r.errors()) c.getSource().sendFailure(Component.literal(" • " + err));
         return r.loaded();
     }
